@@ -25,6 +25,8 @@
             ['label' => 'Riwayat', 'route' => 'mentee.history', 'icon' => 'M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z'],
         ];
     }
+
+    $nav[] = ['label' => 'Releases', 'route' => 'releases.index', 'icon' => 'M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z'];
 @endphp
 
 <div x-show="open" x-transition.opacity @click="open = false"

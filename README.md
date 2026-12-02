@@ -42,6 +42,7 @@ Sistem Absensi Mentoring FPK adalah aplikasi berbasis Laravel yang dirancang unt
 - **Dual Theme**: Dark mode dan light mode dengan preferensi tersimpan di localStorage
 - **Profil User**: Edit foto profil, data akun, dan ubah password
 - **Multi Kelompok**: Mentee dapat mengikuti lebih dari satu divisi mentoring
+- **Releases**: Lihat riwayat versi dan unduh aset rilis terbaru dari GitHub
 - **Responsive Design**: UI mobile-first dengan Tailwind CSS v4 dan Alpine.js
 - **Lokalisasi Indonesia**: Semua pesan sistem dalam Bahasa Indonesia
 

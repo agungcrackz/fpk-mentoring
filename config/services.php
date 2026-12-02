@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'github' => [
+        'releases_url' => 'https://api.github.com/repos/agungcrackz/fpk-mentoring/releases',
+    ],
+
 ];

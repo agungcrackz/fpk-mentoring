@@ -10,6 +10,7 @@ use App\Http\Controllers\Admin\ReportController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\ReleaseController;
 use App\Http\Controllers\Mentee\DashboardController as MenteeDashboard;
 use App\Http\Controllers\Mentee\GroupController as MenteeGroup;
 use App\Http\Controllers\Mentor\DashboardController as MentorDashboard;
@@ -33,6 +34,7 @@ Route::middleware('auth')->group(function () {
     Route::get('/profil', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::put('/profil', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profil/foto', [ProfileController::class, 'removePhoto'])->name('profile.photo.remove');
+    Route::get('/releases', [ReleaseController::class, 'index'])->name('releases.index');
 });
 
 Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->group(function () {
