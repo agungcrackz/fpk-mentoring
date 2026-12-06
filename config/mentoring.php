@@ -4,11 +4,11 @@ return [
     'qr_ttl' => (int) env('MENTORING_QR_TTL', 20),
 
     'prodi_list' => [
-        'Teknik Informatika',
-        'Sistem Informasi',
-        'Manajemen Informatika',
-        'Komputerisasi Akuntansi',
-        'Teknik Komputer',
+        'Sistem Informasi (S1)',
+        'Teknik Informatika (S1)',
+        'Manajemen Informatika (D3)',
+        'Komputerisasi Akuntansi (D3)',
+        'Bisnis Digital (S1)',
     ],
 
     'badge_colors' => [
